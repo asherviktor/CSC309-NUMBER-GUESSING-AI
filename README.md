@@ -11,3 +11,4 @@ Users can dynamically adjust the search range, demonstrating the AI's ability to
 For easy accessibility, the project is designed to be hosted on GitHub and deployed live via Streamlit Cloud.
 
 Ultimately, this project serves as a practical demonstration of how fundamental computer science algorithms can be turned into a professional, user-friendly tool.
+It has a mathematical efficiency of at most seven guesses
